@@ -27,6 +27,11 @@
 ## How to code, test and deploy
 > [!WARNING]
 > If for some reason you can't use wrangler, maybe install it globally? `npm install -g wrangler`
+- If you want to use hono:
+    ```bash
+    npm install hono
+    ```
+    
 
 - To deploy the code (and auto create a worker with ur project name):
     ```bash
